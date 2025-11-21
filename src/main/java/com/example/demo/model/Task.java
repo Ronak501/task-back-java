@@ -21,6 +21,7 @@ public class Task {
     private String description;
     private Boolean completed = false;
 
+    //Make New Model
     @ManyToOne
     @JoinColumn(name = "user_id")
     @JsonBackReference
